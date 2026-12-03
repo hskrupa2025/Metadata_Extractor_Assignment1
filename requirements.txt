@@ -1,0 +1,10 @@
+google-genai>=1.0.0
+python-docx
+python-dotenv
+streamlit
+pandas
+pydantic
+pillow
+fastapi
+uvicorn
+python-multipart
